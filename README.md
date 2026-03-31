@@ -73,10 +73,10 @@ On Windows:
 
 ### 3. Install dependencies
 
-There is no `requirements.txt` file in this project, so install the main dependencies manually:
+Install the project dependencies:
 
 ```bash
-pip install django==5.0.2 mysqlclient==2.2.4 pillow
+pip install -r ../../requirements.txt
 ```
 
 ### 4. Configure the database
